@@ -438,7 +438,7 @@ for (auto& sample : samples_.poses) {
 ## Dependencies
 Add to `CMakeLists.txt` and `package.xml`:
 - `geometry_msgs`
-- `tf2`
+- `tf2`codeStructure
 - `nav_msgs`
 - `rclcpp`
 
@@ -556,7 +556,7 @@ ros2 run yakizbot_localization odometry_motion_model --ros-args -p alpha3:=1.0
 | Issue | Solution |
 |-------|----------|
 | Gazebo cannot find models | Check GAZEBO_MODEL_PATH environment variable |
-| Particles not showing in RViz | Verify topic name and message type |
+| Particles not showing in RViz | Verify tocodeStructurepic name and message type |
 | Node crashes on startup | Check parameter types and values |
 | No odometry data | Ensure robot simulation is running |
 
