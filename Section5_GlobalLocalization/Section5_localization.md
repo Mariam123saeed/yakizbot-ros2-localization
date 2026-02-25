@@ -319,14 +319,14 @@ ros2 launch yakizbot_description gazebo.launch.py world_name:=small_warehouse
 
 ###  Output Examples
 **Figure 1: Small House Environment**
-```
+
 ![robot in small house environment](Sec5_images/smallHouse.png)
-```
+
 
 **Figure 2: Small Warehouse Environment**
-```
+
 ![robot in small warehouse environment](Sec5_images/smallWareHouse.png)
-```
+
 
 ---
 
@@ -444,9 +444,9 @@ Add to `CMakeLists.txt` and `package.xml`:
 
 ###  Code Structure
 **Figure 3: Code Structure in VS Code**
-```
+
 ![code structure in VS Code](Sec5_images/codeStructure.png)
-```
+
 
 ---
 
@@ -470,9 +470,9 @@ ros2 launch yakizbot_bringup simulated_robot.launch.py
 ```
 
 **Figure 4: Robot in Gazebo**
-```
+
 ![robot in Gazebo empty world](Sec5_images/gazebo.png)
-```
+
 
 ### 2. Start the Odometry Motion Model Node
 ```bash
@@ -483,9 +483,9 @@ ros2 run yakizbot_localization odometry_motion_model
 ```
 
 **Figure 5: Terminal Output**
-```
+
 ![terminal showing node startup](Sec5_images/termenal1.png)
-```
+
 
 ### 3. Launch RViz for Visualization
 ```bash
@@ -502,9 +502,9 @@ rviz2
 3. Add PoseArray plugin (topic: `/odometry_motion_model_samples`)
 
 **Figure 6: RViz Configuration**
-```
+
 ![RViz with robot and particles](Sec5_images/Rviz.png)
-```
+
 
 ## Save RViz Configuration
 ```bash
@@ -517,11 +517,6 @@ File → Save Config As → ~/yakizbot_ws/src/yakizbot_localization/rviz/odometr
 ### Default Configuration (α₁=α₂=α₃=α₄=0.1)
 - Particles form a circular distribution
 - Equal uncertainty in all directions (as expected from theory in Section 7.1)
-
-**Figure 7: Default Particle Distribution**
-```
-[Placeholder: Screenshot showing circular particle distribution]
-```
 
 ### Increased Rotational Noise (α₁=1.0)
 ```bash
