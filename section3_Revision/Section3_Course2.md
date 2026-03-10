@@ -555,9 +555,9 @@ ROS 2 supports multiple build types:
 
 ```bash
 cd ~/ros2_ws/src
-ros2 pkg create my_first_cpp_pkg --build-type ament_cmake --dependencies rclcpp std_msgs
+ros2 pkg create --build-type ament_cmake my_first_cpp_pkg  --dependencies rclcpp std_msgs
 ```
-
+ 
 #### Package Structure After Creation
 
 ```
