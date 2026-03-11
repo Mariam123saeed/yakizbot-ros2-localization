@@ -4,7 +4,7 @@
 
 This document combines content from two Udemy courses:
 
-1. **Main Course:** "Self-Driving and ROS 2: Learn by Doing - Map & Localization" (Sections 3, 4, 5, 7)
+1. **Main Course:** "Self-Driving and ROS 2: Learn by Doing - Map & Localization" (Sections 3)
 2. **Additional Source:** "Self-Driving and ROS 2: Learn by Doing - Odometry & Control"  
    [Link to Course](https://www.udemy.com/course/self-driving-and-ros-2-learn-by-doing-odometry-control/)
 
@@ -176,6 +176,9 @@ ROS2 follows a **layered architecture**, where each layer has a clear responsibi
 
 Each layer abstracts the complexity of the layer below it.
 
+![ROS2 Architecture](sec3/ROS2_Architecture.png)
+![ROS2 Architecture Detailed](sec3/ROS2_Architecture2.png)
+
 #### 6.1 DDS (Data Distribution Service)
 
 DDS is responsible for:
@@ -309,6 +312,9 @@ Topics implement **asynchronous** communication using a **publisher–subscriber
 - Decoupled publishers and subscribers
 - Continuous data flow
 
+![Topic - Single Publisher and Single Subscriber](sec3/Topic-SinglePublisherandSingleSubscriber.gif)
+![Topic - Multiple Publishers and Multiple Subscribers](sec3/Topic-MultiplePublisherandMultiplereSubscriber.gif)
+
 **Topic CLI Tools:**
 
 ```bash
@@ -347,6 +353,9 @@ Services implement **synchronous** request–response communication.
 
 - Topics → continuous data stream
 - Services → on-demand request
+
+![Service - Single Service Client](sec3/Service-SingleServiceClient.gif)
+![Service - Multiple Service Clients](sec3/Service-MultipleServiceClient.gif)
 
 **Service CLI Tools:**
 
@@ -555,9 +564,9 @@ ROS 2 supports multiple build types:
 
 ```bash
 cd ~/ros2_ws/src
-ros2 pkg create --build-type ament_cmake my_first_cpp_pkg  --dependencies rclcpp std_msgs
+ros2 pkg create my_first_cpp_pkg --build-type ament_cmake --dependencies rclcpp std_msgs
 ```
- 
+
 #### Package Structure After Creation
 
 ```
@@ -1261,12 +1270,9 @@ ROS2 enables the development of complex robotic systems by:
 
 ## Notes
 
-- This document combines content from Sections 3, 4, 5, and 7 of the main course
+- This document combines content from Sections 3 of the main course
 - Additional content is included from the Odometry & Control course
 - All commands are included and ready to use
 - Duplicate content has been removed for clarity
 - Sections are organized logically from foundations to advanced concepts
 - This provides a complete reference for robotics and ROS2 fundamentals
-```
-
- 
